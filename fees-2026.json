@@ -1,0 +1,396 @@
+{
+  "version": "2026.12",
+  "updated": "2026-12-05",
+  "source": "https://netcutcalc.com",
+  "license": "MIT",
+  "totalPlatforms": 43,
+  "platforms": [
+    {
+      "id": "tiktok-shop-us",
+      "name": "TikTok Shop US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Social Commerce",
+      "headlineFee": "6% standard referral fee (payment processing included)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/tiktok-shop-fee-calculator/"
+    },
+    {
+      "id": "whatnot-us",
+      "name": "Whatnot US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Live Selling",
+      "headlineFee": "8% commission (item only) + 2.9% + $0.30 processing (on total)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/whatnot-fee-calculator/"
+    },
+    {
+      "id": "depop-us",
+      "name": "Depop US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Reselling",
+      "headlineFee": "0% selling fee + 3.3% + $0.45 payment processing",
+      "calculatorUrl": "https://netcutcalc.com/calculators/depop-fee-calculator/"
+    },
+    {
+      "id": "depop-uk",
+      "name": "Depop UK",
+      "region": "UK",
+      "currency": "GBP",
+      "category": "Reselling",
+      "headlineFee": "0% selling fee + 2.9% + £0.30 payment processing",
+      "calculatorUrl": "https://netcutcalc.com/calculators/depop-uk-fee-calculator/"
+    },
+    {
+      "id": "mercari-us",
+      "name": "Mercari US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Reselling",
+      "headlineFee": "10% flat selling fee (on item + buyer shipping), $0 processing",
+      "calculatorUrl": "https://netcutcalc.com/calculators/mercari-fee-calculator/"
+    },
+    {
+      "id": "poshmark-us",
+      "name": "Poshmark US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Reselling",
+      "headlineFee": "$2.95 flat under $15 · 20% commission at $15 or more",
+      "calculatorUrl": "https://netcutcalc.com/calculators/poshmark-fee-calculator/"
+    },
+    {
+      "id": "vinted-uk",
+      "name": "Vinted UK",
+      "region": "UK",
+      "currency": "GBP",
+      "category": "European Reselling",
+      "headlineFee": "0% seller fee (buyer pays ~5% + £0.70 protection)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/vinted-uk-fee-calculator/"
+    },
+    {
+      "id": "vinted-eu",
+      "name": "Vinted EU",
+      "region": "EU",
+      "currency": "EUR",
+      "category": "European Reselling",
+      "headlineFee": "0% seller fee across Europe (buyer pays ~5% + €0.70)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/vinted-eu-fee-calculator/"
+    },
+    {
+      "id": "ebay-us",
+      "name": "eBay US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Marketplace",
+      "headlineFee": "13.6% FVF (most categories) + $0.30 / $0.40 per order",
+      "calculatorUrl": "https://netcutcalc.com/calculators/ebay-us-fee-calculator/"
+    },
+    {
+      "id": "ebay-uk",
+      "name": "eBay UK",
+      "region": "UK",
+      "currency": "GBP",
+      "category": "European Marketplace",
+      "headlineFee": "Private: 0% most items · Business: ~12.8% + £0.30",
+      "calculatorUrl": "https://netcutcalc.com/calculators/ebay-uk-fee-calculator/"
+    },
+    {
+      "id": "etsy-us",
+      "name": "Etsy US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Handmade & POD",
+      "headlineFee": "$0.20 listing + 6.5% transaction + 3% + $0.25 payment",
+      "calculatorUrl": "https://netcutcalc.com/calculators/etsy-fee-calculator/"
+    },
+    {
+      "id": "etsy-eu",
+      "name": "Etsy EU",
+      "region": "EU",
+      "currency": "EUR",
+      "category": "European Handmade & POD",
+      "headlineFee": "€0.19 listing + 6.5% transaction + 4% + €0.30 payment",
+      "calculatorUrl": "https://netcutcalc.com/calculators/etsy-eu-fee-calculator/"
+    },
+    {
+      "id": "stockx-us",
+      "name": "StockX US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Sneakers & Streetwear",
+      "headlineFee": "7%–9% transaction fee ($5 min) + 3% payment processing",
+      "calculatorUrl": "https://netcutcalc.com/calculators/stockx-fee-calculator/"
+    },
+    {
+      "id": "grailed-us",
+      "name": "Grailed US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Streetwear & Luxury",
+      "headlineFee": "9% commission (6% under $120, $1.99 min) + 3.49% + $0.49 Stripe",
+      "calculatorUrl": "https://netcutcalc.com/calculators/grailed-fee-calculator/"
+    },
+    {
+      "id": "gumroad-global",
+      "name": "Gumroad",
+      "region": "US",
+      "currency": "USD",
+      "category": "Digital Products",
+      "headlineFee": "10% + $0.50 flat (or 30% Discover) + 2.9% + $0.30 processing",
+      "calculatorUrl": "https://netcutcalc.com/calculators/gumroad-fee-calculator/"
+    },
+    {
+      "id": "shopify-us",
+      "name": "Shopify Basic",
+      "region": "US",
+      "currency": "USD",
+      "category": "DTC Storefront",
+      "headlineFee": "2.9% + $0.30 Shopify Payments (0% marketplace commission)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/shopify-profit-calculator/"
+    },
+    {
+      "id": "amazon-fba-us",
+      "name": "Amazon FBA US",
+      "region": "US",
+      "currency": "USD",
+      "category": "E-Commerce & FBA",
+      "headlineFee": "15% typical referral fee + FBA fulfillment ($3.22–$6.10+)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/amazon-fba-fee-calculator/"
+    },
+    {
+      "id": "amazon-fba-uk",
+      "name": "Amazon FBA UK",
+      "region": "UK",
+      "currency": "GBP",
+      "category": "European E-Commerce",
+      "headlineFee": "15.3% typical referral (incl. DST) + FBA UK fulfillment",
+      "calculatorUrl": "https://netcutcalc.com/calculators/amazon-fba-uk-fee-calculator/"
+    },
+    {
+      "id": "paypal-us",
+      "name": "PayPal Goods & Services",
+      "region": "US",
+      "currency": "USD",
+      "category": "Payments & Invoicing",
+      "headlineFee": "3.49% + $0.49 commercial (or 2.99% + $0.49 cards, +1.5% intl)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/paypal-fee-calculator/"
+    },
+    {
+      "id": "stripe-us",
+      "name": "Stripe US & EU",
+      "region": "US",
+      "currency": "USD",
+      "category": "Payments & SaaS",
+      "headlineFee": "US: 2.9% + $0.30 · EU/UK Domestic: 1.5% + €0.25 / £0.20",
+      "calculatorUrl": "https://netcutcalc.com/calculators/stripe-fee-calculator/"
+    },
+    {
+      "id": "upwork-global",
+      "name": "Upwork Freelancer",
+      "region": "US",
+      "currency": "USD",
+      "category": "Freelancing",
+      "headlineFee": "10% typical service fee (variable 0%–15% by contract)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/upwork-fee-calculator/"
+    },
+    {
+      "id": "fiverr-global",
+      "name": "Fiverr Seller",
+      "region": "US",
+      "currency": "USD",
+      "category": "Freelancing",
+      "headlineFee": "Flat 20% seller commission on all orders & tips",
+      "calculatorUrl": "https://netcutcalc.com/calculators/fiverr-fee-calculator/"
+    },
+    {
+      "id": "amazon-fbm-us",
+      "name": "Amazon FBM US",
+      "region": "US",
+      "currency": "USD",
+      "category": "E-Commerce",
+      "headlineFee": "15% typical referral fee + self-shipping ($0 FBA fee)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/amazon-fbm-fee-calculator/"
+    },
+    {
+      "id": "walmart-us",
+      "name": "Walmart Marketplace US",
+      "region": "US",
+      "currency": "USD",
+      "category": "E-Commerce",
+      "headlineFee": "8%–15% referral fee ($0 monthly subscription)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/walmart-marketplace-fee-calculator/"
+    },
+    {
+      "id": "reverb-us",
+      "name": "Reverb US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Collectibles",
+      "headlineFee": "5% selling fee ($500 cap) + 3.19% + $0.49 Reverb Payments",
+      "calculatorUrl": "https://netcutcalc.com/calculators/reverb-fee-calculator/"
+    },
+    {
+      "id": "discogs-us",
+      "name": "Discogs US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Collectibles",
+      "headlineFee": "9% marketplace fee (incl. shipping) + PayPal 3.49% + $0.49",
+      "calculatorUrl": "https://netcutcalc.com/calculators/discogs-fee-calculator/"
+    },
+    {
+      "id": "goat-us",
+      "name": "GOAT US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Sneakers",
+      "headlineFee": "9.5% commission + $5 seller fee + optional 2.9% cash-out",
+      "calculatorUrl": "https://netcutcalc.com/calculators/goat-fee-calculator/"
+    },
+    {
+      "id": "tcgplayer-us",
+      "name": "TCGplayer US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Collectibles",
+      "headlineFee": "10.25% commission ($50 cap) + 2.5% + $0.30 processing",
+      "calculatorUrl": "https://netcutcalc.com/calculators/tcgplayer-fee-calculator/"
+    },
+    {
+      "id": "lemon-squeezy-global",
+      "name": "Lemon Squeezy",
+      "region": "US",
+      "currency": "USD",
+      "category": "Digital & SaaS",
+      "headlineFee": "5% + $0.50 Merchant of Record (global VAT/tax included)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/lemon-squeezy-fee-calculator/"
+    },
+    {
+      "id": "paddle-global",
+      "name": "Paddle",
+      "region": "US",
+      "currency": "USD",
+      "category": "Digital & SaaS",
+      "headlineFee": "5% + $0.50 all-in Merchant of Record (no intl surcharge)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/paddle-fee-calculator/"
+    },
+    {
+      "id": "patreon-global",
+      "name": "Patreon Creator",
+      "region": "US",
+      "currency": "USD",
+      "category": "Creator Economy",
+      "headlineFee": "8%–12% platform fee + 2.9% + $0.30 payment processing",
+      "calculatorUrl": "https://netcutcalc.com/calculators/patreon-fee-calculator/"
+    },
+    {
+      "id": "kofi-global",
+      "name": "Ko-fi Creator",
+      "region": "US",
+      "currency": "USD",
+      "category": "Creator Economy",
+      "headlineFee": "0% on donations (5% on Shop/Memberships, 0% with Gold) + payment fee",
+      "calculatorUrl": "https://netcutcalc.com/calculators/ko-fi-fee-calculator/"
+    },
+    {
+      "id": "square-us",
+      "name": "Square Payments US",
+      "region": "US",
+      "currency": "USD",
+      "category": "Payments",
+      "headlineFee": "2.6% + $0.15 in-person | 2.9% + $0.30 online | 3.3% + $0.30 invoice",
+      "calculatorUrl": "https://netcutcalc.com/calculators/square-fee-calculator/"
+    },
+    {
+      "id": "vestiaire-eu",
+      "name": "Vestiaire Collective EU",
+      "region": "EU",
+      "currency": "EUR",
+      "category": "Luxury Reselling",
+      "headlineFee": "12% selling commission + 3% payment processing (€3 min)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/vestiaire-collective-fee-calculator/"
+    },
+    {
+      "id": "ebay-de",
+      "name": "eBay Germany (eBay.de)",
+      "region": "EU",
+      "currency": "EUR",
+      "category": "Reselling",
+      "headlineFee": "0% Private Sellers (Privat) | ~11%–12% + €0.35 Business (Gewerblich)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/ebay-germany-fee-calculator/"
+    },
+    {
+      "id": "amazon-fba-de",
+      "name": "Amazon FBA Germany / EU",
+      "region": "EU",
+      "currency": "EUR",
+      "category": "E-Commerce",
+      "headlineFee": "15% referral + FBA DE fulfillment + optional 19% MwSt/VAT",
+      "calculatorUrl": "https://netcutcalc.com/calculators/amazon-fba-germany-fee-calculator/"
+    },
+    {
+      "id": "tiktok-shop-uk",
+      "name": "TikTok Shop UK",
+      "region": "UK",
+      "currency": "GBP",
+      "category": "Social Commerce",
+      "headlineFee": "9% standard commission (5% electronics) + optional creator affiliate",
+      "calculatorUrl": "https://netcutcalc.com/calculators/tiktok-shop-uk-fee-calculator/"
+    },
+    {
+      "id": "shopee-sg",
+      "name": "Shopee Seller (SG / SEA)",
+      "region": "SEA",
+      "currency": "SGD",
+      "category": "E-Commerce",
+      "headlineFee": "5%–10% commission + 2.18% transaction fee + optional FSS/CCB",
+      "calculatorUrl": "https://netcutcalc.com/calculators/shopee-seller-fee-calculator/"
+    },
+    {
+      "id": "lazada-sg",
+      "name": "Lazada Seller (SG / SEA)",
+      "region": "SEA",
+      "currency": "SGD",
+      "category": "E-Commerce",
+      "headlineFee": "4%–8% commission + 2.18% payment fee + optional Free Shipping Max",
+      "calculatorUrl": "https://netcutcalc.com/calculators/lazada-seller-fee-calculator/"
+    },
+    {
+      "id": "mercari-jp",
+      "name": "Mercari Japan (メルカリ)",
+      "region": "JP",
+      "currency": "JPY",
+      "category": "Reselling",
+      "headlineFee": "Flat 10% selling fee (販売手数料10%, ¥0 payment fee)",
+      "calculatorUrl": "https://netcutcalc.com/calculators/mercari-japan-fee-calculator/"
+    },
+    {
+      "id": "yahoo-auctions-jp",
+      "name": "Yahoo! Auctions Japan (ヤフオク)",
+      "region": "JP",
+      "currency": "JPY",
+      "category": "Reselling",
+      "headlineFee": "10% standard | 8.8% LYP Premium | 5% Yahoo! Flea Market",
+      "calculatorUrl": "https://netcutcalc.com/calculators/yahoo-auctions-japan-fee-calculator/"
+    },
+    {
+      "id": "rakuma-jp",
+      "name": "Rakuten Rakuma (楽天ラクマ)",
+      "region": "JP",
+      "currency": "JPY",
+      "category": "Reselling",
+      "headlineFee": "Tiered 4.5%–10% selling fee based on monthly sales volume",
+      "calculatorUrl": "https://netcutcalc.com/calculators/rakuma-japan-fee-calculator/"
+    },
+    {
+      "id": "amazon-fba-jp",
+      "name": "Amazon.co.jp FBA (日本)",
+      "region": "JP",
+      "currency": "JPY",
+      "category": "E-Commerce",
+      "headlineFee": "8%–15% referral fee + FBA JP fulfillment + optional 10% consumption tax",
+      "calculatorUrl": "https://netcutcalc.com/calculators/amazon-fba-japan-fee-calculator/"
+    }
+  ]
+}
